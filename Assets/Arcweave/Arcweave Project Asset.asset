@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   importSource: 0
   projectJsonFile: {fileID: 4900000, guid: 4b73e0fbaedc706428263206b5fd0f4e, type: 3}
-  userAPIKey: eOGH7dFLgHvAcz3A1e90atz23z4EqpaPZbs1mpOMQHstd41G2Ixzr54voEQL
+  userAPIKey: 
   projectHash: vVljN1jlgq
   locale: 
   fallbackLocales: 0
